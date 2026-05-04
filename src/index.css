@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+body {
+  @apply bg-white text-ink antialiased font-sans;
+}
+
+/* slim native sliders */
+input[type='range'] {
+  @apply w-full h-1 bg-line rounded-full appearance-none cursor-pointer;
+}
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 14px;
+  width: 14px;
+  border-radius: 9999px;
+  background: #111827;
+  border: 2px solid white;
+  box-shadow: 0 0 0 1px #111827;
+}
+input[type='range']::-moz-range-thumb {
+  height: 14px;
+  width: 14px;
+  border-radius: 9999px;
+  background: #111827;
+  border: 2px solid white;
+  box-shadow: 0 0 0 1px #111827;
+}
